@@ -3,10 +3,9 @@
   "nameZh": "随阅",
   "baseUrl": "https://xulq.github.io/tvbooks-site/",
   "supportEmail": "xiaoqiang.xlq@gmail.com",
-  "publisher": "Johnny Xu",
+  "publisher": "沈洁",
   "appStoreUrl": "",
-  "releaseStatus": "internal-testflight",
-  "updated": "2026-11-05",
-  "macReleaseStatus": "external-distribution-testing",
-  "macRole": "apple-books-library-companion"
+  "macAppStoreUrl": "",
+  "updated": "2026-11-08",
+  "macRole": "user-selected-file-and-folder-import"
 }
