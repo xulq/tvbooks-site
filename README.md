@@ -14,4 +14,4 @@ GitHub Pages 托管此中英双语静态站点。运行 `python3 scripts/build_w
 
 网页上传支持手机和电脑浏览器。原生应用仅面向 Apple TV 与 Mac。
 
-网站仅在浏览器中记录语言偏好，不使用第三方分析或联系表单后台。品牌图像及原创示例内容 © 2026 沈洁。Apple TV 和 Apple Books 为 Apple 产品。
+网站仅在浏览器中记录语言偏好，不使用第三方分析或联系表单后台。品牌图像及原创示例内容 © 2026 沈洁。Apple TV 为 Apple 产品。
